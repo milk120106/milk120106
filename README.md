@@ -1,5 +1,5 @@
 **經驗**
-> 少到幾乎沒有，連pytohn都還不太會 skull
+> 少到幾乎沒有，連pytohn都還不太會 lol
 
 **蝦？**
 > - 程式：Python
