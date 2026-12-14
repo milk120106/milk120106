@@ -10,4 +10,4 @@
 > - 活躍：Discord、Github
 > - 其它：[X](https://x.com/milk120106)、[巴哈姆特](https://home.gamer.com.tw/profile/index.php?owner=milk120106)、[HackMD](https://hackmd.io/community/@milk120106)、[Weft](https://weft.my/profile?user=milk120106)
 
-> 請多多指教 uwu
+請多多指教 uwu
