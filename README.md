@@ -1,9 +1,10 @@
 **經驗**
 > 少到幾乎沒有，連pytohn都還不太會 skull
 
-**能力**
+**蝦？**
 > - 程式：Python
 > - 繪畫：超爛的初學者
+> - 遊戲：Minecraft(生電普通，我討厭PVP)、OSU!(新手)、Estella(新手)
 
 **平台**
 > - 活躍：Discord、Github
