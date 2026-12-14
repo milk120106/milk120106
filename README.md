@@ -5,7 +5,7 @@
 > - [Cat Translator (Discord Bot，閉源)](https://github.com/milk120106/Cat-Translator-docs)
 > - L10n Translator Lite / Lab **(Vibe警告)**
 >   - [L10n Translator Lite (Lab前瞻版本，MIT)](https://github.com/milk120106/L10n-Translator-Lite)
->   - [L10n Translator Lab (Lite後的進階版本，內測開發中)](https://discord.com/channels/1517140418322501662/1581319019309432872)
+>   - [L10n Translator Lab (進階版本，內測開發中)](https://discord.com/channels/1517140418322501662/1581319019309432872)
 > - Dark and Light (Minecraft材質包，使用Pixelorama+Python腳本製作中)
 > - WTF Erminal Game (Python終端遊戲，預計是我的第一個人工作品，開發中)
 
