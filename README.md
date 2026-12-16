@@ -1,9 +1,9 @@
 ## Ciallo～(∠・ω< )⌒★
 
-廢物一個 lol
+我是廢物一個 lol
 
 <details>
-<summary><b>專案</b>（點開看）</summary>
+<summary><b>專案</b></summary>
 
 - [Cat Translator (Discord Bot，閉源)](https://github.com/milk120106/Cat-Translator-docs)
 - L10n Translator Lite / Lab **(Vibe警告)**
