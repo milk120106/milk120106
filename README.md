@@ -13,6 +13,9 @@
 - Dark and Light (Minecraft 16*16 材質包，使用 Pixelorama + Python 腳本製作中，可能是我第一個或第二個手工作品，名稱暫定)
 - Hyw Terminal Game (Python 終端遊戲，預計是我的第一或第二個手工作品，開發中)
 
+**如果喜歡就點個Star吧 (⁠ ⁠╹⁠▽⁠╹⁠ ⁠)**
+
+
 </details>
 
 **蝦？**
@@ -22,4 +25,5 @@
 
 **出沒地點**
 - 活躍：Discord、Github
-- 其它：[X](https://x.com/milk120106)、[巴哈姆特](https://home.gamer.com.tw/profile/index.php?owner=milk120106)、[HackMD](https://hackmd.io/community/@milk120106)、[Weft](https://weft.my/profile?user=milk120106)
+- 有機率在此出現：[X](https://x.com/milk120106)、[巴哈姆特](https://home.gamer.com.tw/profile/index.php?owner=milk120106)、[HackMD](https://hackmd.io/community/@milk120106)、[Weft](https://weft.my/profile?user=milk120106)
+- My Discord Server：https://discord.gg/AR2ASpG254
